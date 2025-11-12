@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "titulo": "Pasta Carbonara",
+    "descripcion": "Receta clásica italiana de pasta con salsa cremosa de huevo y panceta",
+    "imagen": "https://tse2.mm.bing.net/th/id/OIP.AU0qA5mWxFTXgL3798488gHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "30 minutos",
+    "dificultad": "Media",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "400", "unidad": "g", "nombre": "Spaghetti" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Panceta o tocino" },
+      { "cantidad": "4", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Queso parmesano rallado" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Pimienta negra" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Sal" }
+    ],
+    "pasos": [
+      "Cocinar la pasta en agua hirviendo con sal hasta que esté al dente",
+      "Dorar la panceta en una sartén",
+      "Batir huevos con parmesano y pimienta",
+      "Mezclar la pasta caliente con panceta y luego con la mezcla de huevo fuera del fuego",
+      "Ajustar con agua de cocción si hace falta y servir"
+    ],
+    "categoria": "Platos principales"
+  },
+  {
+    "id": 2,
+    "titulo": "Ensalada César",
+    "descripcion": "Ensalada fresca con lechuga romana, crutones caseros y aderezo césar",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2018/06/18/5e997e650c7b6.jpeg",
+    "tiempoPreparacion": "20 minutos",
+    "dificultad": "Fácil",
+    "porciones": 2,
+    "ingredientes": [
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Lechuga romana grande" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Pechuga de pollo" },
+      { "cantidad": "50", "unidad": "g", "nombre": "Queso parmesano" },
+      { "cantidad": "2", "unidad": "tazas", "nombre": "Crutones" },
+      { "cantidad": "4", "unidad": "cucharadas", "nombre": "Aderezo césar" }
+    ],
+    "pasos": [
+      "Lavar y secar la lechuga",
+      "Cocinar el pollo y cortarlo en tiras",
+      "Mezclar la lechuga con el aderezo",
+      "Agregar pollo, crutones y parmesano",
+      "Servir inmediatamente"
+    ],
+    "categoria": "Ensaladas"
+  },
+  {
+    "id": 3,
+    "titulo": "Tarta de Manzana Clásica",
+    "descripcion": "Tarta dulce con manzanas caramelizadas y masa casera",
+    "imagen": "https://4.bp.blogspot.com/-IJbYmyjYZTU/W54LMY3rnMI/AAAAAAAAOI4/1Bppq8cmKRA5jKsy_5FjJVVka3fJJtUvwCLcBGAs/s1600/tarta%2Bde%2Bmanzana%2Bfacil%2B%25283%2529.jpg",
+    "tiempoPreparacion": "45 minutos",
+    "dificultad": "Media",
+    "porciones": 6,
+    "ingredientes": [
+      { "cantidad": "3", "unidad": "unidades", "nombre": "Manzanas verdes" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Harina 0000" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Azúcar" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Manteca" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Huevos" }
+    ],
+    "pasos": [
+      "Preparar la masa con harina, manteca y azúcar",
+      "Estirar y colocar en molde",
+      "Cubrir con manzanas",
+      "Hornear a 180°C por 40 minutos",
+      "Espolvorear con azúcar impalpable"
+    ],
+    "categoria": "Postres"
+  },
+  {
+    "id": 4,
+    "titulo": "Pizza Margarita",
+    "descripcion": "Pizza italiana con tomate, mozzarella y albahaca",
+    "imagen": "https://tse4.mm.bing.net/th/id/OIP.3k5lpc7uGCprUQSyLr9segHaE7?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "1 hora",
+    "dificultad": "Media",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "300", "unidad": "g", "nombre": "Harina 000" },
+      { "cantidad": "200", "unidad": "ml", "nombre": "Agua tibia" },
+      { "cantidad": "10", "unidad": "g", "nombre": "Levadura seca" },
+      { "cantidad": "150", "unidad": "g", "nombre": "Mozzarella" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Tomates" }
+    ],
+    "pasos": [
+      "Formar masa y leudar 30 minutos",
+      "Estirar y cubrir con salsa de tomate",
+      "Agregar mozzarella y albahaca",
+      "Hornear a 220°C 12–15 minutos"
+    ],
+    "categoria": "Pizzas"
+  },
+  {
+    "id": 5,
+    "titulo": "Panqueques con Dulce de Leche",
+    "descripcion": "Clásicos panqueques argentinos rellenos de dulce de leche",
+    "imagen": "https://tse2.mm.bing.net/th/id/OIP.-RIprx-GNnjcK04yWD6CEAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "25 minutos",
+    "dificultad": "Fácil",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "200", "unidad": "ml", "nombre": "Leche" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Harina 0000" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Sal" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Dulce de leche" }
+    ],
+    "pasos": [
+      "Batir huevos, leche y harina",
+      "Cocinar panqueques finos",
+      "Rellenar con dulce de leche",
+      "Enrollar y servir"
+    ],
+    "categoria": "Postres"
+  },
+  {
+    "id": 6,
+    "titulo": "Tortilla de Papas",
+    "descripcion": "Tortilla tradicional con papas y cebolla",
+    "imagen": "https://tse3.mm.bing.net/th/id/OIP.nKACO7mRUTDxY6oeQARmmQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "40 minutos",
+    "dificultad": "Media",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "5", "unidad": "unidades", "nombre": "Papas" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla" },
+      { "cantidad": "6", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "100", "unidad": "ml", "nombre": "Aceite de oliva" },
+      { "cantidad": "1", "unidad": "pizca", "nombre": "Sal y pimienta" }
+    ],
+    "pasos": [
+      "Cortar papas y cebolla",
+      "Freír hasta dorar",
+      "Mezclar con huevos batidos",
+      "Cuajar por ambos lados"
+    ],
+    "categoria": "Platos principales"
+  },
+  {
+    "id": 7,
+    "titulo": "Sopa de Calabaza",
+    "descripcion": "Sopa cremosa y reconfortante de calabaza",
+    "imagen": "https://tse2.mm.bing.net/th/id/OIP.gM52uVzrVDrauvSaHN4DTwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "35 minutos",
+    "dificultad": "Fácil",
+    "porciones": 3,
+    "ingredientes": [
+      { "cantidad": "500", "unidad": "g", "nombre": "Calabaza" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Zanahorias" },
+      { "cantidad": "500", "unidad": "ml", "nombre": "Caldo de verduras" },
+      { "cantidad": "1", "unidad": "cucharada", "nombre": "Aceite de oliva" }
+    ],
+    "pasos": [
+      "Saltear cebolla y zanahoria",
+      "Agregar calabaza y caldo",
+      "Cocinar 25 minutos y licuar",
+      "Servir caliente"
+    ],
+    "categoria": "Sopas"
+  },
+  {
+    "id": 8,
+    "titulo": "Brownies de Chocolate",
+    "descripcion": "Brownies húmedos con intenso sabor a cacao",
+    "imagen": "https://kitchenfair.com.mx/wp-content/uploads/2017/07/receta_brownies_1280x854.jpg",
+    "tiempoPreparacion": "40 minutos",
+    "dificultad": "Media",
+    "porciones": 8,
+    "ingredientes": [
+      { "cantidad": "200", "unidad": "g", "nombre": "Chocolate" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Manteca" },
+      { "cantidad": "150", "unidad": "g", "nombre": "Azúcar" },
+      { "cantidad": "3", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "80", "unidad": "g", "nombre": "Harina" }
+    ],
+    "pasos": [
+      "Derretir chocolate con manteca",
+      "Agregar azúcar y huevos",
+      "Incorporar harina",
+      "Hornear 25 minutos a 180°C"
+    ],
+    "categoria": "Postres"
+  },
+  {
+    "id": 9,
+    "titulo": "Milanesas con Puré",
+    "descripcion": "Milanesas doradas con puré de papas cremoso",
+    "imagen": "https://media.airedesantafe.com.ar/p/64fff14409d0bb1b23588155afbdda47/adjuntos/268/imagenes/003/828/0003828059/1200x0/smart/milanesas-rellenas-pure-peny-yob2png.png",
+    "tiempoPreparacion": "50 minutos",
+    "dificultad": "Fácil",
+    "porciones": 4,
+    "ingredientes": [
+      { "cantidad": "4", "unidad": "unidades", "nombre": "Bifes de carne" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Pan rallado" },
+      { "cantidad": "800", "unidad": "g", "nombre": "Papas" },
+      { "cantidad": "50", "unidad": "g", "nombre": "Manteca" }
+    ],
+    "pasos": [
+      "Empanar la carne y freír",
+      "Hervir las papas y pisar",
+      "Mezclar con manteca",
+      "Servir caliente"
+    ],
+    "categoria": "Platos principales"
+  },
+  {
+    "id": 10,
+    "titulo": "Empanadas de Carne",
+    "descripcion": "Empanadas criollas con carne, cebolla y aceitunas",
+    "imagen": "https://tse1.mm.bing.net/th/id/OIP.2YVS7I4vqB72mvvt_S8MzQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "tiempoPreparacion": "1 hora",
+    "dificultad": "Media",
+    "porciones": 12,
+    "ingredientes": [
+      { "cantidad": "500", "unidad": "g", "nombre": "Carne picada" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Cebollas" },
+      { "cantidad": "100", "unidad": "g", "nombre": "Aceitunas verdes" },
+      { "cantidad": "12", "unidad": "unidades", "nombre": "Tapas para empanadas" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Huevo duro" }
+    ],
+    "pasos": [
+      "Dorar cebolla y carne",
+      "Agregar aceitunas y huevo",
+      "Rellenar tapas y cerrar",
+      "Hornear 20 minutos a 200°C"
+    ],
+    "categoria": "Platos principales"
+  },
+  {
+    "id": 11,
+    "titulo": "Budín de Limón",
+    "descripcion": "Budín esponjoso con aroma a limón y glaseado",
+    "imagen": "https://media.diariouno.com.ar/p/671cf4994feb76f1db8af8c0a287c670/adjuntos/298/imagenes/009/431/0009431303/1200x0/smart/receta-budin-limonjpg.jpg",
+    "tiempoPreparacion": "1 hora",
+    "dificultad": "Fácil",
+    "porciones": 8,
+    "ingredientes": [
+      { "cantidad": "3", "unidad": "unidades", "nombre": "Huevos" },
+      { "cantidad": "200", "unidad": "g", "nombre": "Harina leudante" },
+      { "cantidad": "150", "unidad": "g", "nombre": "Azúcar" },
+      { "cantidad": "100", "unidad": "ml", "nombre": "Aceite" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Limón (jugo y ralladura)" }
+    ],
+    "pasos": [
+      "Batir huevos con azúcar y aceite",
+      "Agregar harina y jugo de limón",
+      "Hornear 35 minutos a 180°C",
+      "Glasear y servir"
+    ],
+    "categoria": "Postres"
+  },
+  {
+    "id": 12,
+    "titulo": "Guiso de Lentejas",
+    "descripcion": "Guiso sustancioso con lentejas, verduras y chorizo",
+    "imagen": "https://media.diariouno.com.ar/p/fc9f90f6a94df26df0d6aacc662ac59d/adjuntos/298/imagenes/008/748/0008748360/1200x675/smart/receta-guiso-lentejas-1jpg.jpg",
+    "tiempoPreparacion": "1 hora 15 minutos",
+    "dificultad": "Media",
+    "porciones": 6,
+    "ingredientes": [
+      { "cantidad": "300", "unidad": "g", "nombre": "Lentejas" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Cebolla" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Morrón rojo" },
+      { "cantidad": "2", "unidad": "unidades", "nombre": "Zanahorias" },
+      { "cantidad": "1", "unidad": "unidad", "nombre": "Chorizo colorado" }
+    ],
+    "pasos": [
+      "Saltear cebolla, morrón y zanahoria",
+      "Agregar lentejas y cubrir con agua o caldo",
+      "Cocinar hasta que ablanden",
+      "Sumar chorizo en rodajas y terminar la cocción"
+    ],
+    "categoria": "Platos principales"
+  }
+]
